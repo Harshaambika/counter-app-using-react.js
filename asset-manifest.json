@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/counter-app-using-react.js/static/css/main.e6c13ad2.css",
+    "main.js": "/counter-app-using-react.js/static/js/main.e00aff35.js",
+    "static/js/453.1786e622.chunk.js": "/counter-app-using-react.js/static/js/453.1786e622.chunk.js",
+    "index.html": "/counter-app-using-react.js/index.html",
+    "main.e6c13ad2.css.map": "/counter-app-using-react.js/static/css/main.e6c13ad2.css.map",
+    "main.e00aff35.js.map": "/counter-app-using-react.js/static/js/main.e00aff35.js.map",
+    "453.1786e622.chunk.js.map": "/counter-app-using-react.js/static/js/453.1786e622.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.e00aff35.js"
+  ]
+}
